@@ -6,11 +6,11 @@
 
 Name:		micro64
 Version:	1.00.667
-Release:	4
+Release:	5
 Summary:	Aimed to become the most accurate C64 Emulator
 License:	Freeware
 Group:		Emulators
-URL:		https://micro64.de/
+URL:		https://blog.rosseaux.net/page/986c1ab5667d2dfa6ef552e6dd42fe27/micro64
 Source0:	http://micro64.de/downloads/%{name}-%{version}.zip
 Source1:	micro64.png
 
